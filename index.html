@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jeremiah Austin Chaidez | Portfolio</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #0f172a;
+            color: #e2e8f0;
+        }
+
+        header {
+            background: #020617;
+            padding: 20px;
+            text-align: center;
+            border-bottom: 1px solid #1e293b;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2rem;
+        }
+
+        header p {
+            color: #94a3b8;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: auto;
+            padding: 20px;
+        }
+
+        .section-title {
+            font-size: 1.5rem;
+            margin-bottom: 10px;
+            border-bottom: 2px solid #38bdf8;
+            display: inline-block;
+            padding-bottom: 5px;
+        }
+
+        .projects {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .card {
+            background: #020617;
+            padding: 20px;
+            border-radius: 10px;
+            border: 1px solid #1e293b;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 20px rgba(0,0,0,0.5);
+        }
+
+        .card h3 {
+            margin-top: 0;
+            color: #38bdf8;
+        }
+
+        .card p {
+            color: #94a3b8;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            border-top: 1px solid #1e293b;
+            margin-top: 40px;
+            color: #64748b;
+        }
+
+        .badge {
+            display: inline-block;
+            background: #38bdf8;
+            color: #020617;
+            padding: 5px 10px;
+            border-radius: 5px;
+            font-size: 0.8rem;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Jeremiah Austin Chaidez</h1>
+    <p>Cloud & IT Professional | AWS | Terraform | Networking</p>
+</header>
+
+<div class="container">
+
+    <h2 class="section-title">Upcoming Projects</h2>
+
+    <div class="projects">
+
+        <div class="card">
+            <h3>AWS Static Website Deployment</h3>
+            <p>Deploying a fully automated static website using Terraform, S3, and CloudFront.</p>
+            <span class="badge">In Progress</span>
+        </div>
+
+        <div class="card">
+            <h3>Cloud Monitoring Dashboard</h3>
+            <p>Building a monitoring solution using CloudWatch to track infrastructure performance.</p>
+            <span class="badge">Planned</span>
+        </div>
+
+        <div class="card">
+            <h3>Automated CI/CD Pipeline</h3>
+            <p>Creating a CI/CD pipeline using GitHub Actions and AWS to automate deployments.</p>
+            <span class="badge">Planned</span>
+        </div>
+
+        <div class="card">
+            <h3>Home Lab Network Setup</h3>
+            <p>Designing and configuring a secure home lab with VLANs, firewall rules, and monitoring.</p>
+            <span class="badge">In Progress</span>
+        </div>
+
+    </div>
+
+</div>
+
+<footer>
+    <p>© 2026 Jeremiah Austin Chaidez | Built with HTML & AWS</p>
+</footer>
+
+</body>
+</html>
